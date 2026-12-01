@@ -2,7 +2,7 @@
 
 "magic staff that shoots nyan cat for 0 mana"
 
-https://github.com/user-attachments/assets/b6fb6588-1519-402b-8b05-2df8b91a65f8
+[![Tforge demo](https://img.youtube.com/vi/B9FXLkNcW-8/maxresdefault.jpg)](https://youtu.be/B9FXLkNcW-8)
 
 ## Install
 
